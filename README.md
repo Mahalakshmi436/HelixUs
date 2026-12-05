@@ -1,6 +1,6 @@
 # HelixUs
 
-Private two-person nutrition, food diary, and activity-tracking mobile application built with React Native, Expo, and TypeScript.
+Nutrition, food diary, and activity-tracking mobile application built with React Native, Expo, and TypeScript.
 
 ## Prerequisites
 
