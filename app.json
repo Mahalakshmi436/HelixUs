@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "HelixUs",
+    "slug": "helixus",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.helixus.app"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.helixus.app"
+    }
+  }
+}
